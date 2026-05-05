@@ -94,6 +94,7 @@ Use the / prefix to execute commands defined in the MCP server:
 Commands will auto-complete when you press Tab.
 
 ## Development
+`mcp dev mcp_server.py` for running mcp inspector
 
 ### Adding New Documents
 
